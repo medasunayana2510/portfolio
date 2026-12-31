@@ -1,0 +1,164 @@
+*{
+    /* border: 1px solid red; */
+    margin: 0%;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+.navbar {
+    display:flex;
+    flex-direction:row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 5px;
+    background-color: black;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+.photo_name_div {
+    display: flex;
+    flex-direction: row;
+    padding: 5px;
+}
+
+.photo_name_div a {
+    font-size: 18px;
+    margin: 5px;
+}
+
+#about {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background-image: url('about_background_image.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: cover !important;
+    width: 95vw;
+    height: 38vh;
+    padding: 30px
+}
+
+.about_content h1,h3,p,button {
+    margin-top: 18px;
+}
+
+.about_content button {
+    padding: 8px 50px;
+    background-color: black;
+    color: white;
+    border-radius: 30px;
+    border: none;
+}
+
+#education{
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
+
+#education table {
+    width: 95%;
+    border-collapse: collapse;
+}
+
+#education table th,td {
+    border:2px solid white;
+    text-align: center;
+    padding: 5px;
+}
+
+#skills {
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+    flex-wrap: wrap;
+    width:95%;
+}
+
+#skills .card {
+    border: 2px solid black;
+    text-align: center;
+    padding: 5px;
+    margin:2px;
+    width:23%;
+}
+
+#skills .card img {
+    width: 30%;
+}
+
+.headings {
+    text-align: center;
+    font-size: 40px;
+    margin-top: 20px;
+}
+
+#experience {
+    display:flex;
+    flex-direction: row;
+    width: 95%;
+    padding: 5px;
+}
+
+#experience .experience_card{
+    border: 2px solid black;
+    width: 30%;
+    padding: 5px;
+    margin: 5px;
+}
+
+#experience .experience_card h2{
+    text-align: center;
+}
+
+#experience .role{
+    text-align: center;
+}
+
+#experience .period{
+    text-align: end;
+}
+
+#experience button {
+    padding: 8px 50px;
+    background-color: black;
+    color: white;
+    border-radius: 30px;
+    border: none;
+}
+
+#irealities_experience,#syniverse_experience, #gbst_experience{
+    display: flex;
+    flex-direction: row;
+    width: 95%;
+    flex-wrap: wrap;
+}
+
+.experience_card {
+    border: 2px solid black;
+    width: 30%;
+    padding: 5px;
+    margin: 5px;
+}
+
+.experience_card h2 {
+    text-align: center;
+}
+
+.e_heading{
+    font-weight: bold;
+}
+
+.e_role {
+    display: flex;
+}
+
